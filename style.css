@@ -99,6 +99,13 @@ strong{font-weight:600;color:var(--chalk)}
 .tile img,.lane-card img{transition:transform .3s}
 .tile:hover img,.lane-card:hover img{transform:scale(1.03)}
 
+/* "New merch store in progress" note, beside the Etsy buttons */
+.soon{display:flex;align-items:center;gap:.6rem;font:600 1.125rem/1.2 var(--cond);color:var(--bone)}
+.soon::before{content:"";flex:none;width:.55rem;height:.55rem;border-radius:50%;background:var(--gold)}
+.actions .soon{flex-basis:100%;margin-top:.25rem}
+.lanes+.soon{margin-top:1.75rem}
+.lane-shop .soon{margin:1.1rem 0 0}
+
 /* Find Your Lane */
 .lanes{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.25rem}
 .lane-card{display:flex;flex-direction:column;height:100%;overflow:hidden;background:var(--iron);border:1px solid var(--steel);border-top:3px solid var(--lane);border-radius:8px;color:var(--bone);text-decoration:none;transition:border-color .25s}
