@@ -99,9 +99,9 @@ strong{font-weight:600;color:var(--chalk)}
 .tile img,.lane-card img{transition:transform .3s}
 .tile:hover img,.lane-card:hover img{transform:scale(1.03)}
 
-/* "New merch store in progress" note, beside the Etsy buttons */
-.soon{display:flex;align-items:center;gap:.6rem;font:600 1.125rem/1.2 var(--cond);color:var(--bone)}
-.soon::before{content:"";flex:none;width:.55rem;height:.55rem;border-radius:50%;background:var(--gold)}
+/* "New merch store coming soon" note, beside the Etsy buttons */
+.soon{display:flex;align-items:baseline;gap:.6rem;font:600 1.125rem/1.2 var(--cond);color:var(--bone)}
+.soon::before{content:"";flex:none;translate:0 -.1rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--gold)}
 .actions .soon{flex-basis:100%;margin-top:.25rem}
 .lanes+.soon{margin-top:1.75rem}
 .lane-shop .soon{margin:1.1rem 0 0}
