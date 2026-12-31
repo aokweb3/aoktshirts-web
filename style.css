@@ -199,6 +199,20 @@ strong{font-weight:600;color:var(--chalk)}
   .lanes,.names,.items{grid-template-columns:minmax(0,1fr)}
   .actions .btn{padding-inline:.75rem}
 }
+/* Home page intro (intro.js) */
+.intro-wait::before{content:"";position:fixed;inset:0;z-index:30;background:var(--coal)}
+.intro{position:fixed;inset:0;z-index:30;display:grid;place-items:center;overflow:hidden}
+.intro-bg{position:absolute;inset:0;background:var(--coal)}
+.intro-stage{position:relative;width:min(88vw,74vh,36rem);aspect-ratio:1;perspective:75rem}
+.intro-stage img{position:absolute;inset:0;width:100%;height:100%}
+.intro-less,.intro-more,.intro-fly,.intro-coin{transform-origin:50% 50.4%}
+.intro-less{clip-path:inset(0 0 82.7% 0)}
+.intro-more{clip-path:inset(73% 0 0 0);-webkit-mask:radial-gradient(33.3% 33.3% at 50% 50.4%,transparent 99%,#000 100%);mask:radial-gradient(33.3% 33.3% at 50% 50.4%,transparent 99%,#000 100%)}
+.intro-fly,.intro-coin{position:absolute;inset:0;transform-style:preserve-3d}
+.intro-coin img{-webkit-mask:radial-gradient(33% 33% at 50% 50.4%,#000 99%,transparent 100%),linear-gradient(#000,#000) 12.5% 41%/20% 28% no-repeat;mask:radial-gradient(33% 33% at 50% 50.4%,#000 99%,transparent 100%),linear-gradient(#000,#000) 12.5% 41%/20% 28% no-repeat}
+.intro-coin b{position:absolute;inset:0;clip-path:circle(33% at 50% 50.4%)}
+.intro-coin i{position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.55) 48%,rgba(224,193,105,.5) 53%,transparent 62%)}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
